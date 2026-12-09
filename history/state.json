@@ -1173,9 +1173,9 @@
         "appId": "com.mercadopago.wallet",
         "title": "Mercado Pago: Cuenta Digital",
         "developer": "Mercado Libre",
-        "score": 4.8742795,
-        "ratings": 15594339,
-        "reviews": 446926,
+        "score": 4.8742523,
+        "ratings": 15595120,
+        "reviews": 446935,
         "installs": "100.000.000+",
         "version": "2.465.2",
         "updated": 1796682234000,
@@ -1184,15 +1184,29 @@
         "url": "https://play.google.com/store/apps/details?id=com.mercadopago.wallet&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 131291,
-          "2": 43422,
-          "3": 178514,
-          "4": 948036,
-          "5": 14293060
+          "1": 131238,
+          "2": 43526,
+          "3": 178421,
+          "4": 948649,
+          "5": 14293274
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "ceec0ec7-f1a5-4c0c-bfb0-9b322a284b84",
+        "3fec4df1-6b75-4e1b-8a23-9a577ef3a076",
+        "f0f74917-051f-4b01-9526-8ffbdafe7ee2",
+        "08aa6a0f-09df-4758-9906-4a0949a20626",
+        "b7dd6421-f14c-4c0e-b0c6-ffc3d1df4302",
+        "2125d929-5284-4014-bd9a-9a1816884458",
+        "60e22b3c-abf5-4708-83a4-d41d384463f1",
+        "d0bdc4d0-1ba0-4299-90b3-05f3a5ea241d",
+        "35b8bfce-2211-460f-bd58-0a81fe4a1362",
+        "60448c78-8201-4932-9201-6701174842d6",
+        "606c2433-adc0-41aa-8f82-faf1693ad3d3",
+        "9859b68a-5f29-44e9-8070-5c6edf15ef16",
+        "839658bd-c1bf-48d0-a846-c3900d849a80",
+        "fea34710-ae7d-4182-8554-c7a7efa90946",
         "2f52d85e-29ce-474a-8a5c-96c9931b5772",
         "8b5b8562-cfac-4332-bcb1-e800cb4369eb",
         "dd1fc2db-037a-4f51-bffb-d9fbc27e7bec",
@@ -1293,9 +1307,6 @@
         "53027f92-0c96-4650-bb15-5a70c1609504",
         "0677e0f0-04ac-4c72-bccd-bea1e62a8d15",
         "c3863e6a-8138-4651-9320-d1379bbe4587",
-        "9859b68a-5f29-44e9-8070-5c6edf15ef16",
-        "839658bd-c1bf-48d0-a846-c3900d849a80",
-        "fea34710-ae7d-4182-8554-c7a7efa90946",
         "c4e35597-b30a-44ed-883a-853213cc83cf",
         "8a34def2-7ae2-4064-b5cc-f20b3e9e84b2",
         "8ed7dc13-2e36-4396-9850-572d784b0422",
@@ -3384,7 +3395,7 @@
         "developer": "DiDi Global",
         "score": 4.810287,
         "ratings": 1345164,
-        "reviews": 436034,
+        "reviews": 436035,
         "installs": "10.000.000+",
         "version": "3.3.8",
         "updated": 1795697383000,
@@ -3403,6 +3414,9 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "7e428cc8-1cd6-434f-94a5-98f32be5ef4e",
+        "c8ae5404-b4b9-4008-9d58-7bbab7885cab",
+        "b60566d0-de50-44b9-ad0a-301d7208edea",
         "1e47050e-1518-4ae0-90b0-b8faf32eb676",
         "99b8152a-7802-47f4-bb5c-0649239e3709",
         "e6586bec-0289-45bc-a248-3360851af6d4",
@@ -5542,6 +5556,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "13b53279-5bf2-4d72-8f43-9bf080bb1447",
         "04634535-cc84-42f8-b967-48c7d55b12df",
         "dbe19c90-07e1-4160-8976-da88a75dd872",
         "10512a04-f7e9-4fd5-a31d-957e70b22167",
@@ -6411,7 +6426,7 @@
         "developer": "Nu",
         "score": 4.8196487,
         "ratings": 6076879,
-        "reviews": 113172,
+        "reviews": 113174,
         "installs": "100.000.000+",
         "version": "VARY",
         "updated": 1796385946000,
@@ -6430,6 +6445,8 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "462c38dd-5898-4bd8-843e-6c21d0b886eb",
+        "e3234117-58ab-4d30-82c3-8c9f8a1de8bd",
         "b276af71-9b11-4542-ae4e-e187f402a220",
         "0120b202-8edc-4275-9348-d292e6243212",
         "14d5b47d-b50c-46e8-97ea-3c1f6cdf0236",
@@ -8930,7 +8947,7 @@
         "appId": "com.fintopia.mxcredmex",
         "title": "Credmex: Préstamos de dinero",
         "developer": "Credmex",
-        "score": 4.746725,
+        "score": 4.7467523,
         "ratings": 773851,
         "reviews": 88853,
         "installs": "10.000.000+",
@@ -8941,11 +8958,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.fintopia.mxcredmex&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 19763,
-          "2": 4000,
-          "3": 17150,
-          "4": 70636,
-          "5": 662298
+          "1": 19758,
+          "2": 3999,
+          "3": 17154,
+          "4": 70634,
+          "5": 662303
         },
         "role": "competitor"
       },
@@ -10470,8 +10487,8 @@
         "title": "Duxi Finanzas: Préstamo Seguro",
         "developer": "Duxi Finanzas",
         "score": 4.9301834,
-        "ratings": 328994,
-        "reviews": 33492,
+        "ratings": 329057,
+        "reviews": 33494,
         "installs": "1.000.000+",
         "version": "1.3.3.4",
         "updated": 1795606435000,
@@ -10481,15 +10498,17 @@
         "url": "https://play.google.com/store/apps/details?id=com.duxifinanzas.finance&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 3384,
-          "2": 423,
-          "3": 1522,
-          "4": 5110,
-          "5": 318550
+          "1": 3385,
+          "2": 424,
+          "3": 1523,
+          "4": 5111,
+          "5": 318611
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "da65cf09-4730-4d42-888e-93ae91dbd618",
+        "3fb85c30-a698-47f6-b611-6944dde27b81",
         "cd30207c-0ec4-4669-a94b-17d4fda3e26d",
         "5728b6eb-9917-4b03-95f4-5cf67e3ae528",
         "9c9e0aff-575f-43b2-a212-b7dfc82c9642",
@@ -12616,9 +12635,9 @@
         "appId": "com.mexicash.app",
         "title": "MexiCash-Préstamos de crédito",
         "developer": "Mexicash",
-        "score": 4.7678204,
-        "ratings": 427044,
-        "reviews": 43534,
+        "score": 4.767793,
+        "ratings": 427082,
+        "reviews": 43537,
         "installs": "10.000.000+",
         "version": "1.3.5",
         "updated": 1795660367000,
@@ -12627,15 +12646,18 @@
         "url": "https://play.google.com/store/apps/details?id=com.mexicash.app&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 9068,
-          "2": 2467,
-          "3": 10249,
-          "4": 34969,
-          "5": 370286
+          "1": 9081,
+          "2": 2465,
+          "3": 10240,
+          "4": 34962,
+          "5": 370329
         },
         "role": "self"
       },
       "seenReviewIds": [
+        "b4cd52ad-3a1d-443a-89e6-2ec02bfa451a",
+        "6c903272-6bf5-4973-87b6-0e4cd45f3bcb",
+        "172fab33-9f7d-4a8d-8a4a-da8eb8e517b3",
         "7cecdace-3133-4ca1-8f0c-7e53f1151e5c",
         "a2acceda-53b1-44d2-856e-7242529cf084",
         "fcd16f93-0a11-4b60-ab23-4dfa1f250a69",
@@ -14926,9 +14948,9 @@
         "appId": "com.quieroya.prestamo.loan.cash.credit.mx",
         "title": "Qrece: Préstamos de dinero",
         "developer": "Qrece Developer",
-        "score": 4.840612,
+        "score": 4.8366,
         "ratings": 39272,
-        "reviews": 4516,
+        "reviews": 4517,
         "installs": "1.000.000+",
         "version": "1.6.0",
         "updated": 1790604215000,
@@ -14937,15 +14959,17 @@
         "url": "https://play.google.com/store/apps/details?id=com.quieroya.prestamo.loan.cash.credit.mx&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 1065,
-          "2": 125,
-          "3": 251,
-          "4": 1114,
-          "5": 36713
+          "1": 1109,
+          "2": 129,
+          "3": 249,
+          "4": 1089,
+          "5": 36692
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "5796ffc0-68e4-462c-b6a4-b4d887a43957",
+        "efb76f62-de2c-496d-98a0-d87103fc8fa2",
         "4f24c39d-f8f8-4092-871f-9106599df11d",
         "478ce502-109f-446b-b1a0-0b74c33b968b",
         "5cf51801-beee-415f-86b9-250b595825a5",
@@ -16418,7 +16442,7 @@
         "title": "Baubap: Préstamos sin Buró",
         "developer": "Baubap, S.A.P.I. de C.V., SOFOM, ENR",
         "score": 4.6958046,
-        "ratings": 596221,
+        "ratings": 596230,
         "reviews": 115721,
         "installs": "10.000.000+",
         "version": "5.2.6",
@@ -16428,15 +16452,16 @@
         "url": "https://play.google.com/store/apps/details?id=com.baubap&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 29887,
+          "1": 29888,
           "2": 4053,
           "3": 8347,
           "4": 32953,
-          "5": 520974
+          "5": 520982
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "fe9a0565-20ba-4199-80ca-d9eb4e14f13b",
         "d697b342-5386-426e-b0e0-68e85ceef66f",
         "cecd2f33-6b41-4f23-a41a-c2887d300e15",
         "636fdbc6-5aa7-4be0-a1cb-0f4937564726",
@@ -17372,7 +17397,7 @@
         "developer": "Rápikrédito",
         "score": 4.782037,
         "ratings": 887992,
-        "reviews": 93169,
+        "reviews": 93170,
         "installs": "5.000.000+",
         "version": "2.6.2",
         "updated": 1794231026000,
@@ -17391,6 +17416,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "d7c57c87-0d21-4774-9d55-c512137f4fe2",
         "4d438075-fa5e-40c9-bbe4-db56ec6c0ff1",
         "95e4613c-8468-4581-8227-1589b2764f10",
         "aeff9954-2c3b-434d-afd4-6287e95eadea",
@@ -20647,7 +20673,7 @@
         "developer": "Navi Cred, S.A. de C.V. SOFOM, E.N.R.",
         "score": 4.7341294,
         "ratings": 52653,
-        "reviews": 5173,
+        "reviews": 5175,
         "installs": "500.000+",
         "version": "2.0.1",
         "updated": 1793947410000,
@@ -20666,6 +20692,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "72cc607a-1b0c-45b7-8c93-80146f55efde",
         "325b3f5e-7935-4125-86cc-33e8528b42ac",
         "ef6f952f-dd29-432f-a5bd-8aade7b9d8d4",
         "25cfed1c-09bd-4c27-97cc-6f2c09ba3a85",
