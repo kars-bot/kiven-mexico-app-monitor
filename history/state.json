@@ -1193,8 +1193,8 @@
         "title": "Mercado Pago: Cuenta Digital",
         "developer": "Mercado Libre",
         "score": 4.8735743,
-        "ratings": 15609555,
-        "reviews": 447184,
+        "ratings": 15609553,
+        "reviews": 447195,
         "installs": "100.000.000+",
         "version": "2.465.2",
         "updated": 1796682234000,
@@ -1207,11 +1207,14 @@
           "2": 43723,
           "3": 180602,
           "4": 953322,
-          "5": 14299960
+          "5": 14299962
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "ef18c2f7-57cd-4d92-a0db-835a49802915",
+        "2b51daaf-e9ec-48ad-adcf-12167cb2ffc0",
+        "3a2e3a8f-6066-4280-8a00-41936d9e5d3d",
         "24626d24-7920-4cc7-ae3e-1d4e5ea88f16",
         "20fb8f06-be4e-48c9-98bf-c1d0fa6a02e8",
         "0de51319-2cca-4d54-a8f0-4d7e0587f183",
@@ -5756,6 +5759,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "ccf95db9-9a28-4997-86d2-9b176962ab51",
         "0a485174-cba6-491c-972b-d63651068a40",
         "e44c1e49-fc46-43d4-9877-60e6844975cb",
         "91784d5f-dd90-4b55-acbd-749c7b8f3f4b",
@@ -6639,7 +6643,7 @@
         "title": "Nu: Crédito y Cuenta de Ahorro",
         "developer": "Nu",
         "score": 4.8192463,
-        "ratings": 6078728,
+        "ratings": 6078726,
         "reviews": 113197,
         "installs": "100.000.000+",
         "version": "VARY",
@@ -6650,11 +6654,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.nu.production&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 111476,
+          "1": 111475,
           "2": 37107,
           "3": 80592,
           "4": 380282,
-          "5": 5469241
+          "5": 5469239
         },
         "role": "competitor"
       },
@@ -10780,7 +10784,7 @@
         "developer": "Duxi Finanzas",
         "score": 4.9301066,
         "ratings": 329955,
-        "reviews": 33565,
+        "reviews": 33564,
         "installs": "1.000.000+",
         "version": "1.3.3.4",
         "updated": 1795606435000,
@@ -13029,7 +13033,7 @@
         "developer": "Mexicash",
         "score": 4.76626,
         "ratings": 427876,
-        "reviews": 43581,
+        "reviews": 43583,
         "installs": "10.000.000+",
         "version": "1.3.5",
         "updated": 1795660367000,
@@ -14846,7 +14850,7 @@
         "title": "MontoClic：Crédito Seguro",
         "developer": "MontoClic Dev",
         "score": 4.1930504,
-        "ratings": 2556,
+        "ratings": 2555,
         "reviews": 1112,
         "installs": "500.000+",
         "version": "1.7.1",
@@ -14857,11 +14861,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.crediclic.mx&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 473,
-          "2": 29,
-          "3": 19,
-          "4": 39,
-          "5": 1993
+          "1": 472,
+          "2": 28,
+          "3": 18,
+          "4": 38,
+          "5": 1992
         },
         "role": "competitor"
       },
@@ -19969,7 +19973,7 @@
         "developer": "Fortaprest",
         "score": 4.6362076,
         "ratings": 441764,
-        "reviews": 68372,
+        "reviews": 68373,
         "installs": "5.000.000+",
         "version": "6.0.5",
         "updated": 1794304800000,
@@ -20389,7 +20393,7 @@
         "developer": "BOOYAMX",
         "score": 4.7862124,
         "ratings": 96650,
-        "reviews": 9960,
+        "reviews": 9962,
         "installs": "1.000.000+",
         "version": "2.5.4",
         "updated": 1795080050000,
