@@ -1211,9 +1211,9 @@
         "appId": "com.mercadopago.wallet",
         "title": "Mercado Pago: Cuenta Digital",
         "developer": "Mercado Libre",
-        "score": 4.8736243,
-        "ratings": 15625927,
-        "reviews": 447458,
+        "score": 4.8736124,
+        "ratings": 15625924,
+        "reviews": 447463,
         "installs": "100.000.000+",
         "version": "2.465.2",
         "updated": 1796682234000,
@@ -1222,15 +1222,18 @@
         "url": "https://play.google.com/store/apps/details?id=com.mercadopago.wallet&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 131868,
-          "2": 43407,
-          "3": 181064,
-          "4": 954891,
-          "5": 14314685
+          "1": 131910,
+          "2": 43423,
+          "3": 180926,
+          "4": 955126,
+          "5": 14314522
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "3626aa3c-3f28-41f4-8aab-0848e2b7f1f8",
+        "bfaed588-efb2-4141-a680-da9f3cc43f61",
+        "919df5aa-402a-4a8e-a1f1-9db6a293cf5a",
         "853b0c63-7bd6-4e4a-9a01-d4ae56598d6a",
         "2f320c2b-82e7-41ae-995a-1598e91c1b05",
         "1b2c0710-8523-41c9-a323-d666b88697b2",
@@ -3651,9 +3654,9 @@
         "appId": "com.didiglobal.cashloan",
         "title": "DiDi Finanzas: Rápido y seguro",
         "developer": "DiDi Global",
-        "score": 4.8096876,
-        "ratings": 1345456,
-        "reviews": 436128,
+        "score": 4.8096848,
+        "ratings": 1345468,
+        "reviews": 436125,
         "installs": "10.000.000+",
         "version": "3.3.8",
         "updated": 1796874058000,
@@ -3663,15 +3666,16 @@
         "url": "https://play.google.com/store/apps/details?id=com.didiglobal.cashloan&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 38488,
+          "1": 38489,
           "2": 6567,
-          "3": 13975,
-          "4": 54444,
-          "5": 1231977
+          "3": 13976,
+          "4": 54445,
+          "5": 1231986
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "bb1401a6-3cdc-44eb-aff8-f2cf9859d778",
         "e120895b-c2ae-4a4a-b860-8021837959d4",
         "9fe92a7e-853e-4c6d-b419-389489314e6a",
         "8d3eadb6-48e0-423d-a485-0e9f0311dc7d",
@@ -5936,7 +5940,7 @@
         "appId": "com.kueski.os",
         "title": "Kueski: Compras y Préstamos",
         "developer": "Kueski S.A.P.I de C.V., SOFOM, E.N.R.",
-        "score": 4.364263,
+        "score": 4.364486,
         "ratings": 39967,
         "reviews": 15568,
         "installs": "10.000.000+",
@@ -5948,11 +5952,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.kueski.os&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 4120,
-          "2": 1081,
-          "3": 1711,
-          "4": 2252,
-          "5": 30799
+          "1": 4118,
+          "2": 1080,
+          "3": 1709,
+          "4": 2260,
+          "5": 30795
         },
         "role": "competitor"
       },
@@ -6852,9 +6856,9 @@
         "appId": "com.nu.production",
         "title": "Nu: Crédito y Cuenta de Ahorro",
         "developer": "Nu",
-        "score": 4.8193793,
-        "ratings": 6080395,
-        "reviews": 113215,
+        "score": 4.8193955,
+        "ratings": 6080396,
+        "reviews": 113216,
         "installs": "100.000.000+",
         "version": "VARY",
         "updated": 1796990814000,
@@ -6864,11 +6868,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.nu.production&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 111670,
-          "2": 36849,
-          "3": 80352,
-          "4": 380205,
-          "5": 5471261
+          "1": 111669,
+          "2": 36848,
+          "3": 80351,
+          "4": 380174,
+          "5": 5471323
         },
         "role": "competitor"
       },
@@ -9481,7 +9485,7 @@
         "title": "Credmex: Préstamos de dinero",
         "developer": "Credmex",
         "score": 4.7470074,
-        "ratings": 774477,
+        "ratings": 774491,
         "reviews": 88908,
         "installs": "10.000.000+",
         "version": "3.26.0",
@@ -9493,9 +9497,9 @@
         "histogram": {
           "1": 19758,
           "2": 4011,
-          "3": 17163,
-          "4": 70540,
-          "5": 663001
+          "3": 17164,
+          "4": 70541,
+          "5": 663013
         },
         "role": "competitor"
       },
@@ -13410,7 +13414,7 @@
         "appId": "com.mexicash.app",
         "title": "MexiCash-Préstamos de crédito",
         "developer": "Mexicash",
-        "score": 4.765888,
+        "score": 4.7658877,
         "ratings": 428543,
         "reviews": 43621,
         "installs": "10.000.000+",
@@ -13421,15 +13425,19 @@
         "url": "https://play.google.com/store/apps/details?id=com.mexicash.app&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 9195,
-          "2": 2473,
-          "3": 10399,
-          "4": 35318,
-          "5": 371153
+          "1": 9199,
+          "2": 2471,
+          "3": 10390,
+          "4": 35329,
+          "5": 371149
         },
         "role": "self"
       },
       "seenReviewIds": [
+        "9a37cfee-0f16-4f67-ae7f-6617c9f5484c",
+        "a44a8cd5-08c6-4b5c-b0a1-cda87ed58b9b",
+        "57cacb9b-0d1a-4779-b513-e8d6f2557e56",
+        "b8775d20-942b-4541-a0fe-7c963de77aee",
         "1c072186-dec1-4218-b48d-ae7d2e6cc306",
         "9f99db32-d152-42c3-913f-ae2d11ed5958",
         "bb95efeb-58bf-4590-b8b2-6b246b7a8719",
@@ -15832,8 +15840,8 @@
         "appId": "com.quieroya.prestamo.loan.cash.credit.mx",
         "title": "Qrece: Préstamos de dinero",
         "developer": "Qrece Developer",
-        "score": 4.834937,
-        "ratings": 39392,
+        "score": 4.834318,
+        "ratings": 39401,
         "reviews": 4522,
         "installs": "1.000.000+",
         "version": "1.6.0",
@@ -15843,11 +15851,11 @@
         "url": "https://play.google.com/store/apps/details?id=com.quieroya.prestamo.loan.cash.credit.mx&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 1127,
+          "1": 1134,
           "2": 126,
           "3": 242,
-          "4": 1127,
-          "5": 36767
+          "4": 1125,
+          "5": 36771
         },
         "role": "competitor"
       },
@@ -16843,9 +16851,9 @@
         "appId": "mx.com.tala",
         "title": "Tala: Acceso a tu Crédito",
         "developer": "Tala Mobile",
-        "score": 4.7896523,
-        "ratings": 787985,
-        "reviews": 467068,
+        "score": 4.7896047,
+        "ratings": 787986,
+        "reviews": 467069,
         "installs": "10.000.000+",
         "version": "26.24.1",
         "updated": 1796881776000,
@@ -16854,11 +16862,11 @@
         "url": "https://play.google.com/store/apps/details?id=mx.com.tala&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 29519,
+          "1": 29529,
           "2": 3166,
           "3": 6572,
           "4": 25023,
-          "5": 723700
+          "5": 723692
         },
         "role": "competitor"
       },
@@ -18335,9 +18343,9 @@
         "appId": "com.sggaanalista.rapikredito",
         "title": "Rápikrédito Préstamos crédito",
         "developer": "Rápikrédito",
-        "score": 4.7808,
-        "ratings": 888755,
-        "reviews": 93281,
+        "score": 4.7808747,
+        "ratings": 888791,
+        "reviews": 93280,
         "installs": "5.000.000+",
         "version": "2.6.2",
         "updated": 1794231026000,
@@ -18347,15 +18355,20 @@
         "url": "https://play.google.com/store/apps/details?id=com.sggaanalista.rapikredito&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 17372,
-          "2": 6035,
-          "3": 22665,
-          "4": 61880,
-          "5": 780798
+          "1": 17366,
+          "2": 6033,
+          "3": 22657,
+          "4": 61868,
+          "5": 780862
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "fda91171-969b-45a0-82ba-aa067aa1b347",
+        "32aa1086-9655-4cb5-857b-ac45facadc90",
+        "dc21bdea-bd61-489a-81a2-e5af7e607202",
+        "f5d51935-5893-4a7a-ae59-9721854a3398",
+        "f355dc06-e466-4c4b-8ed2-5f078f9a8390",
         "41446a75-baa7-4b9c-93db-3c4ae32f037d",
         "c163f6e9-66a1-43ce-a9c5-11ca44b6ead5",
         "a9f7ef83-ae3c-48e4-af7b-ef5264b77510",
@@ -20959,9 +20972,9 @@
         "appId": "mx.creo.credit",
         "title": "Booya- Préstamos de crédito",
         "developer": "BOOYAMX",
-        "score": 4.786077,
-        "ratings": 96741,
-        "reviews": 9962,
+        "score": 4.7863812,
+        "ratings": 96755,
+        "reviews": 9963,
         "installs": "1.000.000+",
         "version": "2.5.4",
         "updated": 1795080050000,
@@ -20971,11 +20984,11 @@
         "url": "https://play.google.com/store/apps/details?id=mx.creo.credit&hl=es&gl=mx",
         "genre": "Finanzas",
         "histogram": {
-          "1": 3764,
-          "2": 275,
-          "3": 648,
-          "4": 3509,
-          "5": 88541
+          "1": 3759,
+          "2": 274,
+          "3": 647,
+          "4": 3504,
+          "5": 88565
         },
         "role": "competitor"
       },
