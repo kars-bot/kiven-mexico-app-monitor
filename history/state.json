@@ -7,7 +7,7 @@
         "developer": "MexDin",
         "score": 4.7193055,
         "ratings": 210366,
-        "reviews": 76127,
+        "reviews": 76128,
         "installs": "5.000.000+",
         "version": "2.3.9",
         "updated": 1796037983000,
@@ -26,6 +26,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "76837e27-6f02-4789-9433-60e5832fd95f",
         "e3857499-b4d8-4453-9a05-5735d9ab1cd6",
         "e5df7045-2e0b-478f-9cb7-03b614315b94",
         "c97209e6-a3e8-4d1d-97c5-4ae053dd3b82",
@@ -1226,8 +1227,8 @@
         "title": "Mercado Pago: Cuenta Digital",
         "developer": "Mercado Libre",
         "score": 4.872969,
-        "ratings": 15640045,
-        "reviews": 447688,
+        "ratings": 15640039,
+        "reviews": 447689,
         "installs": "100.000.000+",
         "version": "2.465.2",
         "updated": 1796682234000,
@@ -1239,12 +1240,17 @@
           "1": 133284,
           "2": 43804,
           "3": 181115,
-          "4": 959964,
-          "5": 14321861
+          "4": 959963,
+          "5": 14321856
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "438abb6b-d8eb-4cce-8ccd-eacc68db9959",
+        "c12981b9-2c10-4f61-89af-90238af194a4",
+        "4205cf00-61e8-40e5-addf-7ecaa1f82f69",
+        "d2b9f17a-f6fa-49db-98cf-ad1999b2e1a0",
+        "37a46068-9de0-4163-b3ef-80c5727ec988",
         "53db5df6-238e-4a04-ac47-665bb6be3e1c",
         "078a7417-fc92-49f7-9ec9-890a58f63364",
         "98d18c6e-5a0b-4329-b35e-1ecdfc46a19f",
@@ -1307,7 +1313,6 @@
         "465f62ed-dbef-4665-ae56-87d3f6b663bf",
         "418ad655-6407-44f5-b600-bf8346168225",
         "392a53d9-4cad-4226-aaf1-80e350f8ecc9",
-        "ea4b6208-720b-4a25-8036-109cf9b241c6",
         "1cda89ed-548f-458e-bcce-7b4bf5a8ee84",
         "0c1d134e-0193-4b0a-8048-e11593decc66",
         "0af0e616-db49-4a3a-80c3-2e46c24586f8",
@@ -1341,6 +1346,7 @@
         "c00d30e1-a6a1-4e8e-9856-cdc280631122",
         "8ef0f6f3-a513-4446-b778-d0974d43299e",
         "213d59e9-8086-49c4-8bba-c29287a2d546",
+        "ea4b6208-720b-4a25-8036-109cf9b241c6",
         "e1cf2be5-96cd-435f-b8fa-60cd3d0fa7e7",
         "d3ae169f-35c6-4973-aac1-176e74332a93",
         "0741dae2-8f85-4999-a0f5-095ff4c944ee",
@@ -3785,7 +3791,7 @@
         "title": "DiDi Finanzas: Rápido y seguro",
         "developer": "DiDi Global",
         "score": 4.8094378,
-        "ratings": 1345529,
+        "ratings": 1345528,
         "reviews": 436163,
         "installs": "10.000.000+",
         "version": "3.3.8",
@@ -3800,11 +3806,12 @@
           "2": 6573,
           "3": 13976,
           "4": 54469,
-          "5": 1231941
+          "5": 1231940
         },
         "role": "competitor"
       },
       "seenReviewIds": [
+        "7d690224-1adb-433f-93e7-a9c9b420e1e0",
         "ee837986-52d8-4e47-a7ca-2e2545b87f3a",
         "f0ced6f7-bd5f-404f-ac7b-99fee9b57941",
         "20183068-5db6-48d2-9129-80c69b223596",
@@ -6138,6 +6145,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "202b8bd9-0190-4fa7-bac9-5d2833b1780b",
         "bda2c16a-942a-467e-ad88-983d1cdebcd2",
         "bba04648-ec6c-4e40-bf42-c78db303254f",
         "d8a766ce-3d2e-44d0-81d6-4317d23601e7",
@@ -7064,6 +7072,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "c382ab56-2b7a-40a7-8206-6ff960f5b3f5",
         "b9bc5cee-abe9-422a-bae2-ef3b40f3d0ef",
         "a5966713-25ba-4f91-9263-fa33bce4effc",
         "3335cc17-d05a-4db4-9114-9227a13dfbd9",
@@ -9722,7 +9731,7 @@
         "developer": "Credmex",
         "score": 4.746672,
         "ratings": 774674,
-        "reviews": 88925,
+        "reviews": 88926,
         "installs": "10.000.000+",
         "version": "3.26.0",
         "updated": 1795500129000,
@@ -9740,6 +9749,7 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "1ff1e407-2250-436a-a41b-4ec94ac0874b",
         "d7492bee-a75f-4eda-9454-4988291f664c",
         "8f46d065-b624-45c8-af90-69510b17b772",
         "ab96c418-f8a0-43e5-9d0c-2aca0371898c",
@@ -11357,12 +11367,13 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "7838b1ec-80ac-4296-9e93-a3e79a33513a",
+        "2e1a8985-0a49-4716-b7df-275fb325558f",
         "62ca0767-3aaf-4e31-bd84-ba0ee6edde17",
         "87bfdbbd-a035-4305-b256-5d3677ecd862",
         "efb3eb03-a680-4579-8d6b-df428540d58a",
         "ac3e364e-8b89-4a26-8a66-1775d7d44f96",
         "e5ff4c96-d5b9-48ff-a498-009bf6c7ddf1",
-        "88b486b1-6588-40d9-865d-136c7db49882",
         "3100cf6d-9d18-418d-8495-a0e24f6551f8",
         "2aa5bcae-44fc-44c8-a95b-05926d864d22",
         "40e15e37-ef6b-4ca0-a712-3247dc2b32f4",
@@ -11456,6 +11467,7 @@
         "cccf0142-f144-4e34-baa6-9d4507f02f98",
         "726654ae-446f-4806-b7d8-73acec979aa7",
         "e13a32f7-c4f0-4824-98eb-89a34a7adf28",
+        "88b486b1-6588-40d9-865d-136c7db49882",
         "b1d29a2f-ce55-44bb-b222-8fc33a010fdc",
         "c86aabae-cd8f-4f44-9cb2-9d2f7c29a5e9",
         "7e6f5b96-62f9-47b7-be1f-58e0e634b177",
@@ -13771,6 +13783,9 @@
         "role": "self"
       },
       "seenReviewIds": [
+        "88aabe5b-17eb-41a5-bdba-4444a813fda4",
+        "70ad103e-0492-4461-ba33-b2af6deb76d5",
+        "ea63b243-51a0-4f5d-94b1-0c7847ca9ba7",
         "a982513f-0792-4f32-928f-e6cdb26cdbcd",
         "b1c07b14-4f20-404b-8616-27e56db1077f",
         "d951a1f5-d9b4-4fdd-8c5e-923878855f52",
@@ -16214,7 +16229,7 @@
         "developer": "Qrece Developer",
         "score": 4.8368993,
         "ratings": 39444,
-        "reviews": 4529,
+        "reviews": 4528,
         "installs": "1.000.000+",
         "version": "1.6.0",
         "updated": 1790604215000,
@@ -18736,7 +18751,7 @@
         "developer": "Rápikrédito",
         "score": 4.7803993,
         "ratings": 888938,
-        "reviews": 93304,
+        "reviews": 93305,
         "installs": "5.000.000+",
         "version": "2.6.2",
         "updated": 1794231026000,
@@ -18755,6 +18770,8 @@
         "role": "competitor"
       },
       "seenReviewIds": [
+        "97b4df5d-2cd4-44fe-8229-6a748e16c673",
+        "413ff2f5-661a-4fa6-b41b-e9ec862c0358",
         "4a56b913-566c-44b3-8700-4451d89613bd",
         "8a36cbca-ee47-4549-a7e7-c3b6bb1972aa",
         "3299a5eb-a044-4dd6-839b-2be980b31dbc",
@@ -21421,7 +21438,7 @@
         "title": "Booya- Préstamos de crédito",
         "developer": "BOOYAMX",
         "score": 4.7866006,
-        "ratings": 96807,
+        "ratings": 96806,
         "reviews": 9966,
         "installs": "1.000.000+",
         "version": "2.5.4",
@@ -21436,7 +21453,7 @@
           "2": 283,
           "3": 654,
           "4": 3496,
-          "5": 88621
+          "5": 88620
         },
         "role": "competitor"
       },
@@ -22281,7 +22298,7 @@
         "developer": "Navi Cred, S.A. de C.V. SOFOM, E.N.R.",
         "score": 4.7387605,
         "ratings": 52897,
-        "reviews": 5184,
+        "reviews": 5185,
         "installs": "500.000+",
         "version": "2.0.1",
         "updated": 1793947410000,
